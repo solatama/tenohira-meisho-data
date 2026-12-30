@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>てのひら名所の地図データ</title>
+<meta name="description" content="アプリ「てのひら名所」で、OpenStreetMap を加工して作ったデータを無料で配るページです。">
+<link rel="icon" href="icon.png">
+<style>
+:root { color-scheme: light dark; --ink: #1d2430; --soft: #5b6472; --line: #d9dee6; --paper: #fbfcfd; --link: #0b5cad; }
+@media (prefers-color-scheme: dark) { :root { --ink: #e9edf3; --soft: #a2adbb; --line: #2e3743; --paper: #11161d; --link: #82bbf5; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.8 -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+header img { width: 72px; height: 72px; border-radius: 16px; display: block; }
+h1 { font-size: clamp(25px, 7vw, 32px); line-height: 1.35; word-break: auto-phrase; margin: 20px 0 12px; }
+h2 { font-size: 21px; margin: 52px 0 10px; }
+h3 { font-size: 17px; margin: 0; }
+h3 span { color: var(--soft); font-weight: 400; font-size: 14px; margin-left: 6px; }
+p { margin: 0 0 12px; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 4px; }
+.places { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.places li { display: flex; gap: 16px; align-items: center; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.places p { margin: 0; color: var(--soft); font-size: 15px; line-height: 1.6; }
+.places a { flex: none; min-height: 44px; display: flex; flex-direction: column; justify-content: center; text-align: right; line-height: 1.4; }
+small { color: var(--soft); font-size: 13px; font-variant-numeric: tabular-nums; }
+.credits { padding-left: 20px; font-size: 14px; line-height: 1.7; color: var(--soft); overflow-wrap: anywhere; }
+code { font: 14px/1.6 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="icon.png" alt="">
+<h1>てのひら名所の地図データ</h1>
+<p>iPhone Duo のアプリ「てのひら名所」は、街や川の形の一部を <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> から作っています。加工したデータと作り方を、ここで無料で配ります。</p>
+<p lang="en">The app “Tenohira Meisho” builds parts of its scenery from OpenStreetMap. The derived data and the scripts that made it are free to download here.</p>
+</header>
+
+<h2>データ</h2>
+<ul class="places">
+<li><div><h3>富士山 <span lang="en">Mount Fuji</span></h3><p>湖の形</p></div><a href="data/fuji.zip" download aria-label="富士山をダウンロード、18 KB">ダウンロード<small>18 KB</small></a></li>
+<li><div><h3>万里の長城 <span lang="en">Great Wall of China</span></h3><p>城壁の道筋、見張り台、建物、道</p></div><a href="data/greatwall.zip" download aria-label="万里の長城をダウンロード、6.0 MB">ダウンロード<small>6.0 MB</small></a></li>
+<li><div><h3>タージ・マハル <span lang="en">Taj Mahal</span></h3><p>庭、川岸、町。霊廟などの配置は手順の中</p></div><a href="data/tajmahal.zip" download aria-label="タージ・マハルをダウンロード、3.0 MB">ダウンロード<small>3.0 MB</small></a></li>
+<li><div><h3>ゴールデンゲートブリッジ <span lang="en">Golden Gate Bridge</span></h3><p>橋の位置と主塔、街の建物、海岸線</p></div><a href="data/goldengate.zip" download aria-label="ゴールデンゲートブリッジをダウンロード、5.6 MB">ダウンロード<small>5.6 MB</small></a></li>
+<li><div><h3>ヨセミテ渓谷 <span lang="en">Yosemite Valley</span></h3><p>川、池、沢、滝の位置</p></div><a href="data/yosemite.zip" download aria-label="ヨセミテ渓谷をダウンロード、22.5 MB">ダウンロード<small>22.5 MB</small></a></li>
+<li><div><h3>ストーンヘンジ <span lang="en">Stonehenge</span></h3><p>石の輪郭、堀と土手、道、林</p></div><a href="data/stonehenge.zip" download aria-label="ストーンヘンジをダウンロード、3.9 MB">ダウンロード<small>3.9 MB</small></a></li>
+<li><div><h3>ビッグ・ベン <span lang="en">Big Ben</span></h3><p>建物、川、道、公園、木</p></div><a href="data/bigben.zip" download aria-label="ビッグ・ベンをダウンロード、3.3 MB">ダウンロード<small>3.3 MB</small></a></li>
+<li><div><h3>エッフェル塔のまわり <span lang="en">Around the Eiffel Tower</span></h3><p>建物、川、道、公園、木</p></div><a href="data/eiffel.zip" download aria-label="エッフェル塔のまわりをダウンロード、13.0 MB">ダウンロード<small>13.0 MB</small></a></li>
+<li><div><h3>ナイアガラの滝 <span lang="en">Niagara Falls</span></h3><p>川、島、滝の線、建物、橋</p></div><a href="data/niagara.zip" download aria-label="ナイアガラの滝をダウンロード、6.8 MB">ダウンロード<small>6.8 MB</small></a></li>
+<li><div><h3>ギザのピラミッド <span lang="en">Pyramids of Giza</span></h3><p>ピラミッドの位置、遺構、道</p></div><a href="data/giza.zip" download aria-label="ギザのピラミッドをダウンロード、8.1 MB">ダウンロード<small>8.1 MB</small></a></li>
+<li><div><h3>スフィンクスのまわり <span lang="en">Around the Great Sphinx</span></h3><p>神殿の壁、通路、堀</p></div><a href="data/sphinx.zip" download aria-label="スフィンクスのまわりをダウンロード、7.1 MB">ダウンロード<small>7.1 MB</small></a></li>
+</ul>
+
+<h2>使ってよい条件</h2>
+<p>地図から作ったデータは、元の地図と同じ <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0</a> で使えます。商用にも使えます。使うときは「© OpenStreetMap contributors」と書き、手を加えたデータを配るときは同じ条件にしてください。</p>
+<p lang="en">Data derived from OpenStreetMap is available under the Open Database License 1.0. © OpenStreetMap contributors.</p>
+
+<h2>開き方</h2>
+<p>ZIP の中の <code>.city</code> は、三角形を並べたアプリ用の形式です。同じ ZIP に入っている <code>read_city.py</code> で、一般的な3Dソフトで開ける OBJ に変えられます。</p>
+<p><code>python3 read_city.py giza.city giza.obj</code></p>
+<p><code>how</code> フォルダには、地図の受け取り方と加工の手順が入っています。富士山は、湖の形の画像だけです。</p>
+<p lang="en">Each .city file is a compressed list of triangles. Use the included read_city.py to convert it to OBJ. The “how” folder contains the map queries and processing scripts.</p>
+
+<h2>地図のほかに使ったデータ</h2>
+<ul class="credits"><li lang="en">Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.</li><li lang="en">Contains modified Copernicus Sentinel data 2021-2026.</li><li lang="en">Elevation and orthoimagery courtesy of the U.S. Geological Survey (modified).</li></ul>
+</main>
+</body>
+</html>
